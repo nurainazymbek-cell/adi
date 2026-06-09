@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Maison Elara luxury fashion house." />
+    <title>Maison Elara | Quietly Exceptional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      Complimentary delivery and returns on all orders
+      <button class="announcement-close" aria-label="Dismiss announcement">&times;</button>
+    </div>
+
+    <header class="header">
+      <button class="icon-button menu-trigger" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#new-arrivals">New arrivals</a>
+        <a href="#collections">Collections</a>
+        <a href="#accessories">Accessories</a>
+      </nav>
+      <a class="logo" href="#" aria-label="Maison Elara home">
+        <span>Maison</span>
+        <strong>ELARA</strong>
+      </a>
+      <div class="header-actions">
+        <button class="text-button search-trigger">Search</button>
+        <button class="text-button account-button">Account</button>
+        <button class="text-button cart-trigger">Bag <span class="bag-count">0</span></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img src="assets/campaign-hero.png" alt="Model wearing an ivory coat in a sunlit gallery" />
+        <div class="hero-copy">
+          <p class="eyebrow">Spring / Summer 2026</p>
+          <h1>Quietly<br /><em>exceptional.</em></h1>
+          <p class="hero-description">A study in modern elegance. Sculptural silhouettes, impeccable materials, enduring confidence.</p>
+          <a class="arrow-link" href="#new-arrivals">Explore the collection <span>&rarr;</span></a>
+        </div>
+        <p class="hero-index">01 &nbsp; / &nbsp; The New Uniform</p>
+      </section>
+
+      <section class="intro section-pad" id="collections">
+        <p class="eyebrow">Maison Elara</p>
+        <h2>Designed to exist<br /><em>beyond the moment.</em></h2>
+        <p>Every piece is considered. From the precision of a seam to the weight of a fabric, our collections honor the art of dressing with intention.</p>
+        <a class="arrow-link dark" href="#journal">Discover our story <span>&rarr;</span></a>
+      </section>
+
+      <section class="category-grid section-pad">
+        <article class="category-card category-ready">
+          <div class="category-photo"><img src="assets/campaign-hero.png" alt="Ivory tailoring collection" /></div>
+          <div><p class="eyebrow">01</p><h3>Ready-to-wear</h3><a href="#new-arrivals">Shop the edit</a></div>
+        </article>
+        <article class="category-card category-evening">
+          <div class="category-photo"><img src="assets/evening-editorial.png" alt="Black evening dress on stone staircase" /></div>
+          <div><p class="eyebrow">02</p><h3>Evening</h3><a href="#new-arrivals">Enter the evening</a></div>
+        </article>
+        <article class="category-card category-accessories" id="accessories">
+          <div class="category-photo"><img src="assets/bag-product.png" alt="Black leather handbag on pedestal" /></div>
+          <div><p class="eyebrow">03</p><h3>Accessories</h3><a href="#new-arrivals">View accessories</a></div>
+        </article>
+      </section>
+
+      <section class="products section-pad" id="new-arrivals">
+        <div class="section-heading">
+          <div><p class="eyebrow">Curated for you</p><h2>New arrivals</h2></div>
+          <div class="product-controls">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="ready">Ready-to-wear</button>
+            <button class="filter" data-filter="accessories">Accessories</button>
+          </div>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-category="ready">
+            <div class="product-image product-ivory"><img src="assets/campaign-hero.png" alt="The Arco Coat" /><span>New</span></div>
+            <div class="product-meta"><div><h4>The Arco Coat</h4><p>Wool and cashmere</p></div><strong>$2,850</strong></div>
+            <button class="add-button" data-name="The Arco Coat" data-price="2850">Add to bag</button>
+          </article>
+          <article class="product-card" data-category="accessories">
+            <div class="product-image"><img src="assets/bag-product.png" alt="The Elara Bag" /><span>Exclusive</span></div>
+            <div class="product-meta"><div><h4>The Elara Bag</h4><p>Calfskin leather</p></div><strong>$1,980</strong></div>
+            <button class="add-button" data-name="The Elara Bag" data-price="1980">Add to bag</button>
+          </article>
+          <article class="product-card" data-category="ready">
+            <div class="product-image product-evening"><img src="assets/evening-editorial.png" alt="The Nocturne Dress" /></div>
+            <div class="product-meta"><div><h4>The Nocturne Dress</h4><p>Silk crepe</p></div><strong>$2,460</strong></div>
+            <button class="add-button" data-name="The Nocturne Dress" data-price="2460">Add to bag</button>
+          </article>
+          <article class="product-card" data-category="accessories">
+            <div class="product-image product-detail"><img src="assets/bag-product.png" alt="The Petite Elara Bag" /></div>
+            <div class="product-meta"><div><h4>The Petite Elara</h4><p>Calfskin leather</p></div><strong>$1,620</strong></div>
+            <button class="add-button" data-name="The Petite Elara" data-price="1620">Add to bag</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="editorial" id="journal">
+        <img src="assets/evening-editorial.png" alt="Model in a black dress on a stone staircase" />
+        <div class="editorial-copy">
+          <p class="eyebrow">Journal / Volume 01</p>
+          <h2>The art of<br /><em>arrival.</em></h2>
+          <p>An invitation to dress for the evening in silhouettes that hold the room, then linger in memory.</p>
+          <a class="arrow-link" href="#new-arrivals">Explore evening <span>&rarr;</span></a>
+        </div>
+      </section>
+
+      <section class="services section-pad">
+        <div><p class="eyebrow">01 / Visit us</p><h3>Private appointments</h3><p>Discover the collection with a dedicated client advisor.</p><a href="#">Book an appointment</a></div>
+        <div><p class="eyebrow">02 / The maison</p><h3>Crafted with purpose</h3><p>Learn about our atelier, materials, and considered approach.</p><a href="#">Our philosophy</a></div>
+        <div><p class="eyebrow">03 / Client services</p><h3>Here for you</h3><p>Personal assistance, from first discovery to delivery.</p><a href="#">Contact us</a></div>
+      </section>
+
+      <section class="newsletter">
+        <p class="eyebrow">The private list</p>
+        <h2>Notes from<br /><em>the maison.</em></h2>
+        <p>Receive private previews, collection stories, and invitations.</p>
+        <form>
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit" aria-label="Subscribe">&rarr;</button>
+        </form>
+        <small>By subscribing, you agree to our privacy policy.</small>
+      </section>
+    </main>
+
+    <footer class="footer section-pad">
+      <a class="logo footer-logo" href="#"><span>Maison</span><strong>ELARA</strong></a>
+      <div><h5>Explore</h5><a href="#new-arrivals">New arrivals</a><a href="#collections">Collections</a><a href="#accessories">Accessories</a></div>
+      <div><h5>Client services</h5><a href="#">Contact</a><a href="#">Delivery & returns</a><a href="#">Care guide</a></div>
+      <div><h5>Follow</h5><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">LinkedIn</a></div>
+      <p class="copyright">&copy; 2026 Maison Elara</p>
+    </footer>
+
+    <div class="overlay"></div>
+    <aside class="cart-drawer" aria-label="Shopping bag">
+      <div class="drawer-header"><h3>Your bag</h3><button class="drawer-close" aria-label="Close bag">&times;</button></div>
+      <div class="cart-items"><p class="empty-message">Your bag is currently empty.</p></div>
+      <div class="cart-footer">
+        <div><span>Subtotal</span><strong class="cart-total">$0</strong></div>
+        <button class="checkout">Proceed to checkout</button>
+      </div>
+    </aside>
+    <aside class="mobile-menu">
+      <button class="mobile-close" aria-label="Close menu">&times;</button>
+      <a href="#new-arrivals">New arrivals</a><a href="#collections">Collections</a><a href="#accessories">Accessories</a><a href="#journal">Journal</a>
+    </aside>
+    <div class="search-panel">
+      <button class="search-close" aria-label="Close search">&times;</button>
+      <p class="eyebrow">Search the maison</p>
+      <input type="search" placeholder="What are you looking for?" autofocus />
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
